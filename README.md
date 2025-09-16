@@ -1,4 +1,3 @@
-```markdown
 # 🚀 Kubernetes Microservices Platform with Helm Charts
 
 A cloud-native microservices application orchestrated with **Kubernetes** and **Helm**, featuring scalable architecture, service discovery, and automated deployments.  
@@ -27,17 +26,10 @@ A cloud-native microservices application orchestrated with **Kubernetes** and **
 
 ---
 
-## 📂 Project Structure
-```
+<img width="1893" height="954" alt="Screenshot 2025-09-17 002924" src="https://github.com/user-attachments/assets/c5a5d199-b033-4dc9-b55a-b4ab1304c4a0" />
 
-k8s-microservices-project/
-├── frontend/             # Helm charts for deployments
-├── helm-chart/           # Source code for each microservice
-│   ├── frontend/
-│   ├── product-api/
-│   └── user-service/
-├── product-service/
-└── README.md
+
+<img width="829" height="435" alt="Screenshot 2025-09-17 003035" src="https://github.com/user-attachments/assets/d8499b44-0c38-4ecb-9b00-11e46a97b25b" />
 
 ````
 
@@ -71,6 +63,8 @@ k8s-microservices-project/
 ---
 
 ## 📊 Architecture Diagram
+
+<img width="1536" height="1024" alt="ChatGPT Image Sep 17, 2025, 01_13_06 AM" src="https://github.com/user-attachments/assets/f56158aa-19a1-433b-a27a-1ddf0c88dc05" />
 
 
 ---
